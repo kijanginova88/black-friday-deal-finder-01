@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Lantern — Real Black Friday 2026 Deals, Checked Today</title>
+<meta name="description" content="40 real Black Friday and Cyber Monday deals from Amazon, Best Buy, Walmart and Target. Every price checked on 27 November 2026, with an honest verdict on whether each one is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&#9679;</span> Deal&nbsp;Lantern</a>
+    <p class="topbar-note">Black Friday 2026 &middot; prices checked 27 Nov 2026</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">Black Friday &middot; 27 Nov &ndash; Cyber Monday 30 Nov 2026</p>
+    <h1>Real Black Friday deals.<br>Checked today. No inflated &ldquo;was&rdquo; prices.</h1>
+    <p class="lede">Every deal below was read from a store page or a deals roundup that names the store, on 27 November 2026. Each card shows the sale price, the usual price, the saving, when it was checked, and an honest verdict: a new low, a strong deal, or a routine sale.</p>
+    <dl class="stats" id="stats">
+      <div><dt>Deals checked</dt><dd id="stat-deals">&ndash;</dd></div>
+      <div><dt>Stores</dt><dd id="stat-stores">&ndash;</dd></div>
+      <div><dt>Biggest cut</dt><dd id="stat-biggest">&ndash;</dd></div>
+      <div><dt>Total savings</dt><dd id="stat-savings">&ndash;</dd></div>
+    </dl>
+  </section>
+
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product or brand&hellip;" autocomplete="off">
+    </label>
+    <div class="filter-row">
+      <label>Category
+        <select id="category"><option value="">All categories</option></select>
+      </label>
+      <label>Store
+        <select id="store"><option value="">All stores</option></select>
+      </label>
+      <label>Discount
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="">Any verdict</option>
+          <option value="new-low">New low only</option>
+          <option value="strong">Strong deals only</option>
+          <option value="routine">Routine sales only</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount first</option>
+          <option value="saved">Most money saved first</option>
+          <option value="price-asc">Lowest price first</option>
+          <option value="price-desc">Highest price first</option>
+          <option value="name">Product name A&ndash;Z</option>
+        </select>
+      </label>
+    </div>
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+  </section>
+
+  <section aria-label="Deals">
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No deals match those filters. Try clearing the search or widening the discount.</p>
+  </section>
+
+  <section id="compare" class="compare" aria-label="Same product at more than one store"></section>
+
+  <section class="method" aria-label="How the prices were checked">
+    <h2>How a deal earns its verdict</h2>
+    <ul>
+      <li><strong class="pill pill-new-low">New low</strong> &mdash; the lowest price the source has seen for this listing, or a record low it names.</li>
+      <li><strong class="pill pill-strong">Strong deal</strong> &mdash; a large cut (usually 25% or more, or hundreds of dollars) against a usual price the store itself lists.</li>
+      <li><strong class="pill pill-routine">Routine sale</strong> &mdash; a modest cut, or a better price at another store on this page. Worth buying only if you want it now.</li>
+    </ul>
+    <p>Each card names where its price was read and when. Target prices come from a roundup that checked them on 25 Nov 2026; the rest were read on 27 Nov 2026. Prices move fast in Black Friday week and can change or sell out &mdash; confirm the price on the store page before you buy. &ldquo;View deal&rdquo; opens the store product page where one was verified, or the deals roundup that lists the deal at that store.</p>
+    <p>Deal Lantern is an independent finder built for make.fun&rsquo;s Black Friday bounty. It is not affiliated with Amazon, Best Buy, Walmart, Target, or any brand shown, and it earns nothing from the links.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Deal Lantern &middot; Black Friday 2026 &middot; 40 deals from 4 stores &middot; prices read 27 Nov 2026 (WIB)</p>
+  </div>
+</footer>
+
+<dialog id="detail" class="detail">
+  <form method="dialog"><button class="detail-close" aria-label="Close">✕</button></form>
+  <div id="detail-body"></div>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
